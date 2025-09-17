@@ -1,6 +1,6 @@
 # Getting Started Guide
 
-## 📋 Prerequisites
+## Prerequisites
 
 ### Required Software
 - **Python**: 3.10 or higher
@@ -13,7 +13,7 @@
 - **Postman**: For API testing
 - **DBeaver**: For database management
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the Repository
 ```bash
@@ -120,7 +120,7 @@ cd frontend
 npm test
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
