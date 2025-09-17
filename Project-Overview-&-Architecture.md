@@ -1,6 +1,6 @@
 # KU-Hangout Project Overview
 
-## �� Project Description
+## Project Description
 KU-Hangout is a web application designed for KU students to connect, plan activities, and hang out together. The platform facilitates social interaction and event planning within the university community.
 
 ## Architecture Overview
@@ -31,7 +31,7 @@ KU-Hangout is a web application designed for KU students to connect, plan activi
 - **Database**: SQLite (Development) / PostgreSQL (Production)
 - **CORS**: django-cors-headers
 
-## 📁 Project Structure
+## Project Structure
 KU-Hangout/
 ├── frontend/ # React frontend
 │ ├── src/
@@ -59,3 +59,4 @@ KU-Hangout/
 - **Typography**: Segoe UI, Tahoma, Geneva, Verdana
 - **Spacing**: Bootstrap spacing system
 - **Components**: React Bootstrap components
+
