@@ -82,7 +82,7 @@ npm run dev
 ```
 Frontend will be available at: `http://localhost:5173`
 
-## 🔧 Development Tools Setup
+## Development Tools Setup
 
 ### VS Code Extensions
 - Python
