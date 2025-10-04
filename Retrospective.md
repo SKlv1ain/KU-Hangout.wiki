@@ -33,7 +33,7 @@
 
 ---
 
-## Sprint 3 (Template)
+## Sprint 3
 
 ### ✅ What went right
 -  Finish function to create post for user and check for user token
@@ -48,3 +48,19 @@
 ### 🎯 Next Sprint Plan
 -  Finish homepage fully (add feature to filter post and search post)
 -  Implement function for user to join existing plans
+
+---
+
+## Sprint 4 (Template)
+
+### ✅ What went right
+-
+
+### ❌ What went wrong
+-
+
+### 🔧 What could be improved
+-  
+
+### 🎯 Next Sprint Plan
+-  
