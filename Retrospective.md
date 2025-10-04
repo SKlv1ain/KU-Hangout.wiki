@@ -36,13 +36,15 @@
 ## Sprint 3 (Template)
 
 ### ✅ What went right
--  
+-  Finish function to create post for user and check for user token
+-  Complete backend for homepage
 
 ### ❌ What went wrong
--  
+-  Not design plan to handle filed tags properly (in first version user can't choose tags that already exist)
 
 ### 🔧 What could be improved
--  
+-  Design model and serializer for backend to be more flexible to change
 
 ### 🎯 Next Sprint Plan
--  
+-  Finish homepage fully (add feature to filter post and search post)
+-  Implement function for user to join existing plans
