@@ -51,16 +51,17 @@
 
 ---
 
-## Sprint 4 (Template)
+## Sprint 4
 
 ### ✅ What went right
--
+- Our communication are more obviously, it makes our work easier to pass through the problem that we found.  
+- Everyone did their work very well and complete.  
 
 ### ❌ What went wrong
--
+- There were still some error when we connect backend with frontend in some function. 
 
 ### 🔧 What could be improved
--  
+- We will assign more work to make this project complete.  
 
 ### 🎯 Next Sprint Plan
--  
+- Complete this project and deploy the project to local web.
