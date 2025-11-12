@@ -71,12 +71,14 @@
 ## Sprint 5
 
 ### ✅ What went right
-- 
+- Everyone has become more determined to produce quality work that can be practically applied.
+- Redesign it to look more appealing, comfortable to use, and more user-friendly.
+
 ### ❌ What went wrong
-- 
+- There were too many responses sent, causing an error notification.
 
 ### 🔧 What could be improved
-- 
+- Modify and optimize it so the response sends only what’s necessary.
 
 ### 🎯 Next Sprint Plan
--
+- Review and fix minor details to prepare for deployment.
