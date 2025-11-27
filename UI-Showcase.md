@@ -1,5 +1,3 @@
-# UI Showcase
-
 A visual tour of KU-Hangout’s core flows so teammates, stakeholders, and new contributors can understand the experience at a glance.
 
 ## Contents
