@@ -68,6 +68,3 @@ Highlights:
 3. Keep dimensions consistent (e.g., 1600×900) for a clean grid layout.
 4. Update this page whenever UI changes significantly to keep demos accurate.
 
----
-
-Need more context? Jump back to the [README UI Preview](../README.md#ui-preview) for a condensed summary.
